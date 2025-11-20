@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of QuizBot AI: PDF to MCQ",
+  "description": "An AI-powered application that transforms PDF documents into interactive multiple-choice quizzes. Users can upload PDFs, have questions automatically extracted and enhanced by AI, and practice with a dynamic quiz interface.",
+  "requestFramePermissions": []
+}
